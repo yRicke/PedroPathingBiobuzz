@@ -93,7 +93,7 @@ public class TeleOpFieldCentric extends LinearOpMode {
                             gamepad1.right_stick_x, gamepad1.left_trigger > 0);
                 }
                 intake.run(gamepad1.a, gamepad1.left_bumper);
-                flywheel.applyRpm(2650);
+                flywheel.applyRpm(2600);
                 transfer.run(shootRequested, gamepad1.left_bumper);
                 trigger.run(shootRequested);
                 flowerCollect.run(gamepad1.b);

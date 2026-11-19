@@ -16,7 +16,7 @@ import java.util.function.LongSupplier;
 public class PedroDrive {
     private static final double PRECISION_MULTIPLIER = 0.3;
     private static final double HOLD_INPUT_THRESHOLD = 0.1;
-    private static final double HOLD_VELOCITY_THRESHOLD = 0.2;
+    private static final double HOLD_VELOCITY_THRESHOLD = 1.0;
     private static final double AIM_TOLERANCE_DEGREES = 1.0;
     private static final double MAX_AIM_CORRECTION_DEGREES = 8.0;
     // Potencia por rad/s: freia pela velocidade medida, sem derivar o tx ruidoso.

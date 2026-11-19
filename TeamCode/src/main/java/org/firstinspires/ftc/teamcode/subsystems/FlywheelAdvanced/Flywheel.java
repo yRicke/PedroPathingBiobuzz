@@ -147,7 +147,7 @@ public class Flywheel {
         automaticMode = FlywheelRpmTable.Mode.STOPPED;
     }
 
-    private void applyRpm(double rpm) {
+    public void applyRpm(double rpm) {
         double currentRpm = getRPM();
         if (!Double.isFinite(rpm) || rpm <= 0 || !Double.isFinite(currentRpm)) {
             stopMotorOutput();

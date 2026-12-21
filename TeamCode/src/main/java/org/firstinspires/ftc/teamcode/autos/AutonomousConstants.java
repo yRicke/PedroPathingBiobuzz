@@ -7,7 +7,7 @@ public final class AutonomousConstants {
     public static final long TERTIARY_INITIAL_DELAY_MS = 8000;
     public static final long SPIN_UP_MS = 1250;
     public static final long AIM_TIME_MS = 500;
-    public static final long SHOOT_TIME_MS = 1750;
+    public static final long SHOOT_TIME_MS = 2250;
     public static final long FLOWER_COLLECT_MS = 2000;
     // Servos posicionais nao informam a chegada: reserva tempo para o movimento.
     public static final long FLOWER_SERVO_SETTLE_MS = 500;

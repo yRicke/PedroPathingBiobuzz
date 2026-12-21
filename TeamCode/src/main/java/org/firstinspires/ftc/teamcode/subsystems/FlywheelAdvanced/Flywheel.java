@@ -17,9 +17,9 @@ public class Flywheel {
     public static final String MOTOR_TWO_NAME = "launcher_motor_two";
     public static final double TICKS_PER_REVOLUTION = 28;
     public static final double GEAR_RATIO = 1;
-    public static final double KS = 0.078;
-    public static final double KV = 0.00015849;
-    public static final double KP = 0.00169;
+    public static final double KS = 0.043489;
+    public static final double KV = 0.00018016;
+    public static final double KP = 0.00893;
     public static final double BASE_RPM = 2570;
     // Referencia: saida das bolas -> abertura, medida no Flywheel Calibration - 3D.
     // Distancia zero desativa o par correspondente.
